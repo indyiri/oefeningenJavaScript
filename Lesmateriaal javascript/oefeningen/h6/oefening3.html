@@ -2,11 +2,26 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>Oefening 3</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="oefening3.css">
 </head>
 <body>
+<h1>Weer in <span id="locatieLabel" class="muted">—</span></h1>
 
+<div id="status" class="muted">Nog niet geladen…</div>
+
+<div class="panel" id="weerPanel" aria-live="polite">
+    <div class="row"><dt>Temperatuur</dt><dd id="temp">—</dd></div>
+    <div class="row"><dt>Vochtigheidsgraad</dt><dd id="humidity">—</dd></div>
+    <div class="row"><dt>Windsnelheid</dt><dd id="wind">—</dd></div>
+</div>
+
+<p>
+    <button id="btnMijnLocatie">Mijn locatie</button>
+    <button id="btnBrussel">Brussel</button>
+    <button id="btnAntwerpen">Antwerpen</button>
+</p>
 <script src="js/oefening3.js"></script>
 </body>
 </html>

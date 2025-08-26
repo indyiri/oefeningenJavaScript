@@ -1,0 +1,27 @@
+:root {
+    font-family: system-ui, Arial, sans-serif;
+}
+
+body {
+    margin: 2rem;
+}
+
+.panel {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    max-width: 600px;
+    background: #fafafa;
+}
+
+.muted {
+    color: #666;
+}
+
+button {
+    padding: .5rem .9rem;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    margin-top: 1rem;
+}

@@ -2,11 +2,25 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>Oefening 2</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="oefening2.css">
 </head>
 <body>
+<h1>Weer in <span id="locatieLabel" class="muted">—</span></h1>
 
-<script src="js/oefening2.js"></script>
+<div id="status" class="muted">Nog niet geladen…</div>
+
+<div class="panel" id="weerPanel" aria-live="polite">
+    <div class="row"><dt>Temperatuur</dt><dd id="temp">—</dd></div>
+    <div class="row"><dt>Vochtigheidsgraad</dt><dd id="humidity">—</dd></div>
+    <div class="row"><dt>Windsnelheid</dt><dd id="wind">—</dd></div>
+</div>
+
+<p>
+    <button id="reload" type="button">Ververs</button>
+</p>
+
+<script defer src="js/oefening2.js"></script>
 </body>
 </html>
